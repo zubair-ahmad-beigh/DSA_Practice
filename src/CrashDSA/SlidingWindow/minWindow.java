@@ -1,10 +1,10 @@
 package CrashDSA.SlidingWindow;
 
 public class minWindow {
-    public static String minWindow(String s,String t){
-        int minLength=Integer.MAX_VALUE;
-        String ans="";
-        for(int i=0;i<s.length();i++) {
+    public static String minWindow(String s,String t) {
+        int minLength = Integer.MIN_VALUE;
+        String ans = "";
+        for (int i = 0; i < s.length(); i++) {
             for (int j = i; j < s.length(); j++) {
                 String sub = s.substring(i, j + 1);
                 if (containsAll(sub, t)) {
@@ -15,7 +15,7 @@ public class minWindow {
                 }
             }
         }
-            return ans;
+        return ans;
     }
     public static boolean containsAll(String sub,String t){
         int []freq=new int[128];
